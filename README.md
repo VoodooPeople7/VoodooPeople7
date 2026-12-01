@@ -7,6 +7,59 @@
      "Non-Breath Oblige" - PinocchioP
 
 
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+
+<div align="center">
+welcome to my profile
+
+<div align="center">
+made this all just to show my social in Pony Town
+
+<br><br>
+<div align="center">
+let me introduce myself...
+
+<br><br>
+<br><br>
+<br><br>
+
+˚ʚ♡ɞ₊ <br>
+→ My nicknames are Eva, Fez or the combination of my nicknames Fezeva. I mostly dont use my real name on the internet.
+
+→ No matter if im young or old, i don't like to reveal my age either
+
+→ I speak English(B2-B3 language level) and Turkish
+
+→ Im Bigender, Aegosexual, Fictosexual and Cupioromantic
+
+→ Im Cancer(♋︎), i don't know much about Zodiac signs but i find it interesting
+
+→ I would like to share some of my psychological stuff, SOME might make you not want to talk to me. I have short-temper, bad memory, fragile, identity confusion/identity diffusion and some non-innocent thoughts
+
+<div align="center">
+˚ʚ♡ɞ₊
+
+<br><br>
+<br><br>
+
+since i suck at describing myself, here is my kin characters and songs:
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
