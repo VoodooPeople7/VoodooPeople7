@@ -48,7 +48,13 @@ let me introduce myself...
 
 since i suck at describing myself, here is my kin characters and songs:
 
+<br><br>
 
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/c3177bd29f5c52cbc00a9058a8fa6ba6e38ab83e/edd3617f2c1adac9d01f3714efae2588.jpg)
+↑"Rolling Girl" a song made by wowoka
+
+![Image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/c3177bd29f5c52cbc00a9058a8fa6ba6e38ab83e/bakugou-katsuki.gif)
+↑"Katsuki Bakugou" from My Hero Academia
 
 
 
