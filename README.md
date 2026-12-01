@@ -38,7 +38,7 @@ let me introduce myself...
 
 → Im Cancer(♋︎), i don't know much about Zodiac signs but i find it interesting
 
-→ I would like to share some of my psychological stuff, SOME might make you not want to talk to me. I have short-temper, bad memory, fragile, identity confusion/identity diffusion and some non-innocent thoughts
+→ I would like to share some of my psychological stuff, SOME might make you not want to talk to me. I have short-temper, bad memory, fragile, identity confusion/identity diffusion, mood swings and some non-innocent thoughts
 
 <div align="center">
 ˚ʚ♡ɞ₊
