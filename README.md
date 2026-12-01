@@ -68,6 +68,21 @@ since i suck at describing myself, here is my kin characters and songs:
 ![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/d9bd1b6833a16aaea638c5f6db4c43524fdc4e71/8dab53eff113f665f05e30eabd4388d7.jpg)
 ↑"Rui Kamishiro" from Project Sekai
 
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/f49066efee60b8bdc58621534dd7334968ba4346/0c4a52e0ea7f519c5652589de5ed8165%20(1).jpg)
+↑"Akito Shinonome" from Project Sekai
+
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/78fcdd7473be0f7202f6a2142aff383a49a917d5/images%20(15).jpeg)
+↑"Cubism" a song made by Sasuke Haraguchi
+
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/030b33dc16467cb2786e4ad2a1767893dfa15d1a/ab67616d0000b273855331e8b7397e718c86c1d1.jpeg)
+↑"Kyu-kurarin" a song made by Iyowa
+
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/5e8ad6714e5392785dfcdecf1f0c052084b18b33/ab67616d0000b27340a96de45049b6714636ef2d.jpeg)
+↑"Honestly (feat. Kasane Teto)" a song made by THØRNS
+
+
+
+
 
 
 
