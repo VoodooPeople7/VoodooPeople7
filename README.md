@@ -56,7 +56,8 @@ since i suck at describing myself, here is my kin characters and songs:
 ![Image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/c3177bd29f5c52cbc00a9058a8fa6ba6e38ab83e/bakugou-katsuki.gif)
 ↑"Katsuki Bakugou" from My Hero Academia
 
-
+![Image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/c3177bd29f5c52cbc00a9058a8fa6ba6e38ab83e/novaababy_pindown.io_1782652169.gif)
+↑"Doppo Kunikida" from Bungou Stray Dogs
 
 
 
