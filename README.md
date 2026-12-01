@@ -59,8 +59,14 @@ since i suck at describing myself, here is my kin characters and songs:
 ![Image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/c3177bd29f5c52cbc00a9058a8fa6ba6e38ab83e/novaababy_pindown.io_1782652169.gif)
 ↑"Doppo Kunikida" from Bungou Stray Dogs
 
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/d9bd1b6833a16aaea638c5f6db4c43524fdc4e71/made-some-gifs-from-round-7-since-i-noticed-there-arent-any-v0-czf7gdh4haxd1.gif)
+↑"Till" from Alien Stage
 
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/d9bd1b6833a16aaea638c5f6db4c43524fdc4e71/abnormality-dancing-girl-vocaloid.gif)
+↑"Abnormality Dancing Girl" a song made by Guchiry
 
+![image.alt](https://github.com/VoodooPeople7/VoodooPeople7/blob/d9bd1b6833a16aaea638c5f6db4c43524fdc4e71/8dab53eff113f665f05e30eabd4388d7.jpg)
+↑"Rui Kamishiro" from Project Sekai
 
 
 
